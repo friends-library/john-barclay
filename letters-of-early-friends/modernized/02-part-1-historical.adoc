@@ -1,5 +1,5 @@
 [short="Part I. Historical Letters"]
-== Part I. Historical Letters, Conerning Events, Services, etc. in London
+== Part I. Historical Letters, Concerning Events, Services, etc. in London
 
 [.centered]
 === No. I.
@@ -124,7 +124,7 @@ who became acquainted with Amos Stoddard,--sometime a captain in the Parliament 
 but who, when convinced of Truth, left his command,--and Simon Dring of Moorfields.
 These women having an epistle or testimony given forth by George Fox, that is,
 the first inserted in the volume of his [.book-title]#Doctrinal Books,#
-directed "`To all that would know the Way to the Kingdom,`"
+directed '`To all that would know the Way to the Kingdom,`'
 etc. and this epistle or testimony being printed,
 they delivered or dispersed the same abroad to such as would receive it.
 These women had private meetings at Robert Dring`'s house in Watling-street,
@@ -287,7 +287,7 @@ Send by the next post where they shall be sent to, and by whom and to whom.
 
 Now, dear friend, I have in as brief a way as I could,
 informed you and the rest of my friends,
-as our dear friends Frances Howgill and John Camm;
+as our dear friends Francis Howgill and John Camm;
 desiring that +++_______+++ your petitions may be spread before the Lord,
 that we might be kept faithful to the end; for +++[+++such, there is (?)]
 laid up a crown of life.
@@ -633,9 +633,9 @@ we receive letters from all quarters;--the work goes on
 fast everywhere;--eternal living praises to Him forever!
 Richard Hubberthorne is yet in prison +++[+++_two small abbreviations not intelligible,_]
 and James Parnell is at Cambridge,^
-footnote:[In a letter form Richard Hubberthorne to Francis Howgill, dated from Cambridge,
+footnote:[In a letter from Richard Hubberthorne to Francis Howgill, dated from Cambridge,
 4th of 7th month, 1654, he writes, "`James Parnell and I are in the dungeon as yet,
-where we put the 28th of this last month; but we feel the mighty power of God,
+where we were put the 28th of this last month; but we feel the mighty power of God,
 and are in joy and peace in the Lord: to Him be praise eternal forevermore.`"]
 Our dear brethren, John Audland and John Camm, we hear from,
 and we write to one another twice in the week;--they are near us,--they are precious;
@@ -758,7 +758,7 @@ is spoken of in these terms in the News-books of the day:
 {footnote-paragraph-split}
 "`We have information of several Quakers,
 who have of late been roving about the country in Leicestershire,
-and have had many meeting there, but were dispersed by some of our horse,
+and have had many meetings there, but were dispersed by some of our horse,
 and some of them taken into custody; among the rest, one Fox, a chief Quaker,
 who was this day brought to Whitehall, and had many followers.`"
 --([.book-title]#The Perfect Diurnal,# Feb. 19th, 1655.)
@@ -1038,7 +1038,7 @@ John Slee and Thomas Lawson went into Sussex:
 John Wilkinson and John Story are going westward.
 Thomas Salthouse and Miles Halhead are about Bristol, and lack nothing;
 nor any Friends,--for as they come up here, if any are in need,
-our friends Frances and Edward supply them: the charge truly is great,
+our friends Francis and Edward supply them: the charge truly is great,
 but our desire is to make it as easy as possibly we can.
 
 Here are in this city many precious Friends, and they begin to know George,
@@ -1300,7 +1300,8 @@ Collection._]
 
 [.letter-heading]
 James Nayler^
-footnote:[The name of this Friend is very often spelt Nayler:
+// lint-disable consistent-name-spelling -- the note contrasts historical spellings
+footnote:[The name of this Friend is very often spelt Naylor:
 but the editor has carefully compared his signatures at length in his original letters,
 and plainly discovers it to be Nayler--the "`e,`" and the
 "`o,`" in his hand-writing being distinctly different.]
@@ -1596,12 +1597,12 @@ whose iniquity does increase, and by you is not cried against.
 You have satisfied the world, yes, their desires which they looked for.
 You and your disciples, and the world are joined against the Truth,
 it is manifest through your willfulness and stubbornness;
-and this is the word of the Lord of God to you.--Many did
+and this is the word of the Lord God to you.--Many did
 not expect that you would have been an encourager of such,
 as do cry against the power and life of Truth, but would have been a nourisher of Truth,
 and not have trained up a company against it.
 {footnote-paragraph-split}
-"`And what is that which do fulfill the world`'s prophecy and their desires?
+"`And what is that which does fulfill the world`'s prophecy and their desires?
 Therefore consider, and search yourself, if this be in innocency.
 The light of God in you all I own, but this I judge.
 {footnote-paragraph-split}
@@ -1632,8 +1633,8 @@ may extend in the consequences of it,
 do desire that the House will let us know the grounds and reasons whereupon they
 have proceeded.
 {footnote-paragraph-split}
-_Given at Whitehall the 25th of Dec. 1656.`"
-+++[+++Corresponds with 10th month of Friends of that day._+++]+++
+_Given at Whitehall the 25th of Dec. 1656._`"
++++[+++Corresponds with 10th month of Friends of that day.+++]+++
 {footnote-paragraph-split}
 In [.book-title]#Burton`'s Diary,# vol. i., p. 246,
 we have a report of the proceedings of the House
@@ -1644,7 +1645,7 @@ of the House in its proceedings and sentence against James Nayler.
 The debate on the Protector`'s letter is continued by adjournments from
 time to time;--the House in fact seems unable to give a fair "`account
 of the grounds and reasons whereupon they proceeded to such sentence.`"
-Several members urge the appointment of a committee to prepare and answer to the Protector:
+Several members urge the appointment of a committee to prepare an answer to the Protector:
 at length, on the matter being specially adjourned for the order of a future day,
 "`the business of the day, that is, an answer to the letter,`" becomes,
 (as Burton writes,) "`jostled out; and nobody said a word to it.
@@ -1705,7 +1706,7 @@ As for James Nayler he remains in Bridewell, and is kept close;
 they will not allow any Friends to come at him, but his wife gets to him sometimes.
 He is still in the separation from Truth and from Friends;
 but the work of God goes on and prospers.
-Alexander Parker is here; Edward Burrough is in Essex; and Frances Howgill in Kent.
+Alexander Parker is here; Edward Burrough is in Essex; and Francis Howgill in Kent.
 
 [.signed-section-signature]
 Richard Hubberthorne
@@ -1790,7 +1791,7 @@ cause or business for such his travelling or wandering,
 as the justices or justice of peace, mayors, etc.,
 before whom such person or persons shall be brought,
 shall approve of,`" shall be proceeded against and punished as a rogue, etc.
-([.book-title]#Scobell`'s Acts,# 1657, cap. 21.^
+([.book-title]#Scobell`'s Acts,# 1657, cap. 21.)^
 footnote:[The first mention of the name of Quakers in the record of Parliament
 occurs in the journals of the House of Commons in the year 1654,
 from which the following extract is taken:
@@ -1897,8 +1898,8 @@ and Friends grow into feeling of the power of it.
 I have been with James Nayler three times since I came; he is loving,
 and his love does increase;
 and he feels refreshment from those that be in the life and power of Truth.^
-footnote:[In [.book-title]#Nichol`'s State Papers,#
-(p.143) is a letter addressed to Cromwell from a William Malyn, dated August, 1668,
+footnote:[In [.book-title]#Nickolls`' State Papers,#
+(p.143) is a letter addressed to Cromwell from a William Malyn, dated August, 1658,
 from which the following is extracted:--it is not improbable that there
 was some intention on the part of Cromwell to have discharged James Nayler;
 but he died on the third of the month following that of the date of this letter:
@@ -1923,7 +1924,7 @@ I left him, and went to Paul`'s +++[+++the author of the letter.+++]+++
 After sermon I spoke with my Lord Packe,
 (my Lord Titchbourne and my Lord Barkstead being by,) and
 gave my Lord Packe an account of what I had done,
-and my Lord Packe told me that he did intent tomorrow to wait on your Highness,
+and my Lord Packe told me that he did intend tomorrow to wait on your Highness,
 to give your Highness a particular account of James Nayler.
 {footnote-paragraph-split}
 "`Truly, my Lord, I look upon him to be under a resolved sullenness,
@@ -1979,7 +1980,7 @@ and thereby instrumental in the hand of God for turning many from darkness to li
 and from the power of Satan to the power of God.
 
 "`But he, poor man, became exalted above measure, through the abundance of revelations;
-and in that exaltation did depart from the grace and holy Spirit of God,
+and in that exaltation did depart from the grace and Holy Spirit of God,
 which had been his sufficient teacher.
 Then blindness came over him,
 and he allowed himself to be accounted of above what he ought.
@@ -2310,8 +2311,8 @@ and assembled themselves in Westminster Hall,
 with the intent to represent something to the House touching the men of their way.
 {footnote-paragraph-split}
 "`Saturday, 16th April.--A paper written on the outside thereof with these words, namely,
-"`For the Speaker of the Commons assembled in Parliament,
-these are for him to read to the House of Commons,`" was this day read.
+'`For the Speaker of the Commons assembled in Parliament,
+these are for him to read to the House of Commons,`' was this day read.
 And upon the reading thereof, the same, among other things,
 referred to another paper entitled [.book-title]#A Declaration to Parliament,#
 etc. delivered the 6th day of the 2nd Month called April, 1659,
@@ -2494,11 +2495,11 @@ footnote:[It should have been stated before, (at pages 1,
 etc.,--that they sat as magistrates "`at the Sessions at Appleby,
 January 1652,`" when James Nayler was examined on his indictment
 (with George Fox and Francis Howgill) upon a charge of blasphemy.
-On which occasion, Justice Pearson ordered their hat to be put off,
+On which occasion, Justice Pearson ordered their hats to be put off,
 and then proceeded to question James Nayler;
 it is stated that "`Justice Pearson was convinced at this Sessions by James Nayler,
 as he sat on the bench, as one of his judges.`"
-It is well know Anthony Pearson became the author of that approved work, [.book-title]#The Great Case of Tithes.#--[.book-title]#James Nayler`'s Works,# p.11-16.] +++[+++_torn_]
+It is well known Anthony Pearson became the author of that approved work, [.book-title]#The Great Case of Tithes.#--[.book-title]#James Nayler`'s Works,# p.11-16.] +++[+++_torn_]
 
 ====
 
@@ -2782,7 +2783,7 @@ I was moved to write something to Monk +++[+++General]
 about it, upon which he gave out a few words as an order to the officers and soldiers,
 which did stop them for the present from their rage.^
 footnote:[This order of General Monk, is given in [.book-title]#Sewel`'s History:#
-it has been found among the Swarthmore Collection of M. M. S.,
+it has been found among the Swarthmore Collection of M. S. S.,
 as follows:
 {footnote-paragraph-split}
 __"`St. James,
@@ -2796,7 +2797,7 @@ of England.`"
 "`George Monk.`"]
 I intend to stay in the city about two weeks, and then pass towards Suffolk and Norfolk,
 and then towards Yorkshire.
-Frances Howgill, Samuel Fisher and Joseph Stubbs, are in the city.
+Francis Howgill, Samuel Fisher and Joseph Stubbs, are in the city.
 
 [.signed-section-closing]
 Your dear Brother,
@@ -3050,7 +3051,7 @@ Now I am not so much employed, but that I may settle to write them, if you think
 which I am free to do: or whether you think Thomas Forster may do them,
 who I believe would do them better?
 yet I am very free, and may take as much care as I can, to do them well:
-and for the placing of the counties, which shall be put first, it may be as you orders.
+and for the placing of the counties, which shall be put first, it may be as you order.
 There is only Lincolnshire, Derbyshire and Leicestershire,
 sent up as yet of the Northern counties; so, if you think necessary, they may be sent to,
 to send them up.
@@ -3161,7 +3162,7 @@ Howbeit, the said proclamation also contained a menace or threat in it,
 that impunity was not intended us, if we continued to practice as we had done,
 i+++.+++ e. upon the score of religion.`"^
 footnote:[The following is a copy of the minute of the Council
-Board respecting Friend`'s complaints:
+Board respecting Friends`' complaints:
 {footnote-paragraph-split}
 "`Friday, Nov. 23rd (1660)--+++[+++_corresponds with 9th month_+++]+++
 {footnote-paragraph-split}
@@ -3171,14 +3172,14 @@ Board respecting Friend`'s complaints:
 being present, that the Lord Steward, +++[+++with six other members of the Board+++]+++
 or any three of them,
 be a Committee to consider of the papers and addresses of the Quakers;
-and to prepare such a proclamation of declaration thereupon,
+and to prepare such a proclamation or declaration thereupon,
 as they shall think fit to be offered to the King concerning them; as also to examine,
 where any of the said persons are imprisoned, for what causes they were committed,
 what times they have been under restraint,
 and what will be fit to be done for their enlargement;
 and hereof to make report to the Board.`"
 The business being followed up, a Royal Proclamation was prepared and issued;
-from which the following in an extract:
+from which the following is an extract:
 {footnote-paragraph-split}
 "`January 25th, 1661. +++[+++11th month 1660+++]+++
 Whereas very many persons, commonly known by the name and appellation of Quakers,
@@ -3370,7 +3371,7 @@ and several of the persons chosen to be members of that Parliament,
 being known to be persecutors, that party swayed and carried it by vote;
 in so much that the bill was committed, and at last passed into an act,
 which is entitled: [.book-title]#An Act for Preventing Mischiefs and Dangers That May Arise by Certain
-Persons Called Quakers and Others Refusing to Take Lawful Oaths.#
+Persons Called Quakers and Others Refusing to Take Lawful Oaths.#`"
 
 After setting forth that certain persons named Quakers, and others,
 "`have taken up and maintained sundry dangerous opinions and tenets and, among others,
@@ -3739,7 +3740,7 @@ to consider of a proper remedy _to cure the distempers of these people,_ +++[+++
 and to report the same to this House: the Lord Privy Seal, +++[+++and many others,
 in all thirty-seven peers, among them were the Earls of Pembroke and Anglesey,
 (names mentioned in these letters;) also the Earl of Bridgewater,
-a noted persecutor name in Isaac Penington`'s writings.+++]+++
+a noted persecutor named in Isaac Penington`'s writings.+++]+++
 {footnote-paragraph-split}
 "`May 31st. The Earl of Pembroke reported from the Committee that
 were appointed to consider of the Quaker`'s petition,
@@ -3764,7 +3765,7 @@ is fit also to be debated by the whole House.
 That the Committee will consider of the second part of the order
 of the House for a remedy of the distempers of these people,
 when they have received the resolution of the House concerning
-the third clause offered to their resolution by the Committee.
+the third clause offered to their resolution by the Committee.`"
 July 23rd. The bill is read a first time; but an adjournment of the House takes place.
 November 26th, it is read a second time, and is committed; on the Committee,
 are six bishops (York, London, etc.)
@@ -3796,7 +3797,7 @@ again refers the whole matter to the same Committee before appointed;
 they order the word "`others`" to be added in;
 also to extend the Bill to all others who maintain that all oaths are unlawful.
 Further alterations are brought forward,
-and another conference between the two Housed takes place on "`March 1st,
+and another conference between the two Houses takes place on "`March 1st,
 1662.`"--On "`May 2nd, 1662,`" the Royal assent to the bill is reported.]
 
 [.signed-section-signature]
@@ -4492,7 +4493,7 @@ Sister said, that could not be proved.
 He said, he had letters about it, and their names.
 So Chifines^
 footnote:[This person is spoken of by Pepys,
-in his [.book-title]#Memoirs:#--he was the King`'s closest keeper or page,
+in his [.book-title]#Memoirs:#--he was the King`'s closet keeper or page,
 and is said to have been a great favourite with him.]
 bid us come on the fourth-day; and we do intend to go tomorrow.
 
@@ -4873,7 +4874,7 @@ they did not agree upon a verdict, but several of them stood out.
 +++[+++_Then follows a similar report of what passed,
 to that contained in Ellis Hookes`'s letter next following._]
 The last first-day it was much on me to go to the Bull and Mouth meeting,
-where many of the halbert ears came to take us;
+where many of the halberteers came to take us;
 but they were made to hear me minister near about an hour: afterwards,
 came the Mayor and Brown,
 and I was permitted to speak a little while after the Mayor came,
@@ -4882,7 +4883,7 @@ They sent me and about forty more to Newgate, and nine or ten to Bridewell.^
 footnote:[See George Whitehead`'s [.book-title]#Christian Progress,# p. 283.]
 As for what was done about your sufferings,
 I suppose Gilbert Latey will give you an account; for I abstracted two of your letters,
-one was shown to Albany +++[+++Lord Albany (?)], another to March, and another to Anglesea,
+one was shown to Albany +++[+++Lord Albany (?)], another to Marsh, and another to Anglesea,
 and they all seem to dislike the cruelty that is exercised against you.
 
 [.signed-section-closing]
@@ -5025,7 +5026,7 @@ that the High Sheriff do again apprehend and secure them,
 {footnote-paragraph-split}
 By this order they were again committed to prison,
 and remained there seven years,
-until discharged by the King`'s proclamation.--[.book-title]#Besse`'s Sufferings,# vol, i, p, 246--248.]
+until discharged by the King`'s proclamation.--[.book-title]#Besse`'s Sufferings,# vol. i. p. 246--248.]
 
 [.signed-section-closing]
 Your loving friend,
@@ -5073,7 +5074,7 @@ seemed healthy, and in his prime and strength when first imprisoned.
 I was very sorrowfully affected,
 when I heard how quickly he was dispatched out of the world,
 by the shameful cruelty and inhuman usage inflicted upon him by those
-merciless persecutors.`"--George Whiteheads`'s [.book-title]#Christian Progress#]
+merciless persecutors.`"--George Whitehead`'s [.book-title]#Christian Progress#]
 Last seventh-day Thomas Salthouse with J. Moore went to Kingston,
 where they were taken at a meeting, and several others; and are committed,
 some for not giving bond, (as I hear,)--the rest for a month.
@@ -5158,7 +5159,7 @@ Morgan Watkins to Mary Penington
 [.signed-section-context-open]
 The Gate-house,^
 footnote:[The Gatehouse was a prison situated near the west end of Westminster Abbey;
-to which prison Morgan Watkins was committed, by warrant from the Duke of Albermarle,
+to which prison Morgan Watkins was committed, by warrant from the Duke of Albemarle,
 "`dated 9th of August, 1665, for being at a meeting in St. John`'s.`"--[.book-title]#Besse.#]
 18th of 7th month, +++[+++9th month]
 1665.
@@ -5654,10 +5655,10 @@ and were doubtless often a modification of the plague.
 The first entry in the 4th month is "`Henry Stokes of Stepney, died 24th of 4th month,
 of the Plague; as the searchers of the said parish reported.`"
 The last entry observed of the Plague is on the 19th of 10th month of this year.
-"`During the fore-part of the of period the cases of deaths by the plague,
+During the fore-part of the period the cases of deaths by the plague,
 are reported by the searchers; but when about at its greatest height,
 these reports of diseases by the searchers do not occur in general,
-but the entry is made simply of the Plague, etc.
+but the entry is made simply "`of the Plague,`" etc.
 
 The total number of deaths registered for this year, +++[+++1665]
 as stated above, is: _1177._ The same for 1666 is _106_;
@@ -5780,7 +5781,7 @@ he and his Parliament would make a law _equal_ to the law of God,
 then he might try whether they would walk contrary to that;
 and so pressed him to set Friends at liberty,
 or else the Lord would bring worse judgments upon him.
-And he told him, that the Lord had pleaded with, this city, with plagues, sword,
+And he told him, that the Lord had pleaded with this city, with plagues, sword,
 and with fire; and so left him.
 When he came to the coach side, the footman took off his hat;
 but the King bid him give the man his hat again, and was very mild and moderate.
@@ -5797,8 +5798,7 @@ conspiring with a fierce eastern wind in a very dry season.
 I went on foot to the (Bank side in Southwark,) and saw the whole
 south part of the city burning from Cheapside to the Thames,
 and all along Cornhill, Tower Street, Fen-church Street, Gracious Street,
-and so along to Bainard`'s Castle, and was now taking hold of St. Street,
-Fen-church Street, Gracious Street, and so along to Bainard`'s Castle,
+and so along to Bainard`'s Castle,
 and was now taking hold of St. Paul`'s Church.
 The conflagration was so universal, and the people so astonished,
 that from the beginning,
@@ -5878,7 +5878,7 @@ Friends here are generally well, and meetings thronging full and very peaceable.
 George Fox is not yet come into the city; last sixth-day at night he lay at Aylesbury,
 and on the seventh-day intended to pass to William Barber`'s, four miles from Albans:
 he was expected here this night; we hope he will be here very shortly.
-We be pretty many of the labouring brethren in the city, to, wit, George Whitehead,
+We be pretty many of the labouring brethren in the city, to wit, George Whitehead,
 John Whitehead, Thomas Loe, Josiah Coale, Thomas Rolfe, and myself.
 I this day received a letter from Thomas Salthouse; if with you,
 remember my dear love to him, and to John and Margaret Rouse, Sarah, Mary, Susan,
@@ -5964,7 +5964,7 @@ letter of William Callow has upon it a seal with this motto,
 {footnote-paragraph-split}
 One
 of Richard Farnworth`'s letters had a seal with a skull,
-and the subscription __"`Memento mori:`"__ very generally the initials of writer`'s
+and the superscription __"`Memento mori:`"__ very generally the initials of writers`'
 names are contained on the seals:--"`a flaming sword,`" with his initials,
 was upon one of George Fox`'s seals,
 which he left specially with other articles in his will.]
@@ -6025,7 +6025,7 @@ London, 22nd of 7th month, +++[+++9th month]
 Dear Margaret Fell,
 
 I received your letter dated 15th of the 6th month;
-and I have been most of the time with George Fox in Harnpshire and that way,
+and I have been most of the time with George Fox in Hampshire and that way,
 so that I could not well write an answer.
 This last week Thomas Moore has been twice with the King on two Council days,
 and spoke to him concerning the prisoners: the King told him they were full of business;
@@ -6047,7 +6047,7 @@ John Rouse to his Sister-In-Law Sarah Fell
 
 [.signed-section-context-open]
 Newington, the 15th of 11th month, 1668.
-+++[+++1st month,1669.]
++++[+++1st month, 1669.]
 
 [.salutation]
 Dear Sister,
@@ -6378,7 +6378,7 @@ persons to be employed in the execution thereof.`"
 "`The agents chiefly employed for that work, were generally a company of idle,
 profligate, and mercenary informers,`" who were thus let loose upon Friends:
 one-third of the fines imposed by the act, being set down to the informer,
-in cases of conviction.`"
+in cases of conviction.
 {footnote-paragraph-split}
 "`Thus were we exposed and laid open by a law,
 to be devoured by beasts of prey, (writes William Crouch,) and neither our own innocency,
@@ -6390,7 +6390,7 @@ Neale, in his [.book-title]#History of the Puritans,#
 speaking of the cruel consequences of this Act against Conventicles,
 thus expresses himself: "`Great numbers were prosecuted under this act,
 and many industrious families reduced to poverty.`"--"`The act
-was executed with such severity in Starling`'s Mayorality +++[+++in London,+++]+++
+was executed with such severity in Starling`'s Mayoralty +++[+++in London,+++]+++
 that many of the trading men of the city were removing with their effects to Holland,
 till the King put a stop to it: informers were everywhere at work,
 and having crept into religious assemblies in disguise,
@@ -6734,7 +6734,7 @@ whereas his fees would have been £12 or £20;
 neither would Williamson`'s man take anything,--saying, that if any religion were true,
 it was ours.
 Tomorrow it is to pass the signet, and on sixth-day the privy seal,
-and afterwards the broad seal, which maybe done on any day.
+and afterwards the broad seal, which may be done on any day.
 The power of the Lord has wrought mightily in the accomplishment of it;
 and the Lord has bowed their hearts wonderfully in it,--blessed be his name forever!
 
@@ -6962,7 +6962,7 @@ for nobody would believe they should be permitted to go.
 I have drawn up another pay +++[+++list]
 of about fifty more +++[+++Friends,]
 still left in prison through omissions and oversights of the clerks +++[+++of the peace (?)]
-and of sheriff`'s in their returns; which I intend to present,
+and of sheriffs in their returns; which I intend to present,
 when the Council sits again after the _idle days_ are over.^
 footnote:[Now commonly called _holidays,_ as is supposed.]
 I have not much more at present, but my love to your children Sarah, Susan and Rachel.
@@ -7125,7 +7125,7 @@ and the rest of Friends, in that which is over all, and changes not.
 
 There has been a book^
 footnote:[The book may have been the following: [.book-title]#The Case of the People called Quakers Relating to Oaths or Swearing,#
-1673--[.book-title]#Whitings Catalogue.#--See also [.book-title]#George Fox`'s Journal# under this date.]
+1673--[.book-title]#Whiting`'s Catalogue.#--See also [.book-title]#George Fox`'s Journal# under this date.]
 given to the King and Council, and both the Houses of Parliament;
 and they do generally acknowledge the reason of the thing:
 and Friends did attend the Parliament; and they were so taken with the thing,
@@ -7242,7 +7242,7 @@ Dear George Fox,
 My fervent upright love salutes you.
 Yours per post and by E. M., I have.
 For your business it becomes me not to say what I have endeavoured;
-but I have with much diligence attempted to get all done as I should desire:,
+but I have with much diligence attempted to get all done as I should desire:
 I am yet resolved to make one push more about it;
 so that I cannot write a positive and conclusive account till next seventh or second-day;
 by which time I hope to have an answer of this great man: his uncle lately died,
@@ -7300,7 +7300,7 @@ For George Fox._]
 Alexander Parker to George Fox
 
 [.signed-section-context-open]
-London, 27th of 10th month +++[+++12 month]
+London, 27th of 10th month +++[+++12th month]
 1675.
 
 [.salutation]
@@ -7559,7 +7559,7 @@ in the heavenly virtue of which, I desire to rest; and remain your brother.
 
 [.signed-section-signature]
 Robert Barrow.^
-footnote:[Robert Barrow was born in Lancashire,
+footnote:[Robert Barrow was born in Lancashire.
 He was a zealous labourer in the gospel for twenty-six years,
 and a faithful sufferer for the same in London.
 On his voyage from Jamaica to Pennsylvania he suffered shipwreck on the coast of Florida,
@@ -8110,7 +8110,7 @@ I rest with you in the brotherly unity, your tender brother,
 James Parnell.
 
 [.offset]
-+++[+++_From the original apparently.]
++++[+++_From the original apparently.
 It is addressed_ "`For my dear brother William Dewsbury,
 in the Common jail at Northampton.`" etc.]
 
@@ -8621,7 +8621,7 @@ and we are over all in true peace and unity.
 The bearer, my man, can give you a large account of things.^
 footnote:[See [.book-title]#Besse`'s Sufferings,# vol. i. p. 19--24,
 for an account of the sufferings and persecutions of Friends at Reading.]
-George Lambo; and his wife, and my Ann, +++[+++his wife,]
+George Lamboll and his wife, and my Ann, +++[+++his wife,]
 and Joseph and Benjamin, are all prisoners with me: their dear love is to you,
 in the fellowship that is everlasting, and to Margaret Fell,
 and the rest of the prisoners +++[+++in Lancaster Castle,]
@@ -8793,7 +8793,7 @@ Thomas Salthouse
 George Fox to Friends
 
 [.signed-section-context-open]
-Swarthmore, 2nd of 8th month, +++[+++10 month]
+Swarthmore, 2nd of 8th month, +++[+++10th month]
 1676.
 
 [.salutation]
@@ -8930,7 +8930,7 @@ we had a good meeting at their meetinghouse near Kingsbridge;
 several strangers were there, and we had a blessed meeting.
 On third-day, we came to Plymouth,
 and on the fourth-day we had a large and blessed
-meeting in the Friends new meeting place,
+meeting in the Friends`' new meeting place,
 which is large and very convenient;
 and the people of that town have an ear open to Truth: we stayed on fifth-day,
 and on sixth-day we had another heavenly and blessed meeting.
@@ -8969,7 +8969,7 @@ professors were there, and confessed to Truth;
 and Friends were refreshed and comforted in our visit.
 After the meeting, we came to Captain Whiddon`'s, near Penzance,
 who very lovingly received us.
-On the fifth-day, we travelled to Fallmouth,
+On the fifth-day, we travelled to Falmouth,
 where that evening we had a meeting at Jo. Scantlebury`'s house.
 On sixth-day, we had a meeting at the meetinghouse in the country near Perin;
 and the Lord`'s presence did crown our assembly.
@@ -8985,7 +8985,7 @@ in due time we hope the effect will show itself: the priests`' congregations wer
 and some said if we stayed awhile,
 they thought we should have most of the people of two parishes.
 We rested on the second-day,
-George Whitehead having sprained his foot and on the third-day,
+George Whitehead having sprained his foot; and on the third-day,
 we crossed the country to the north sea to Penvos, a farm belonging to Laurence Growdon,
 where we lodged, L. G. being with us.
 
@@ -9203,7 +9203,7 @@ that "`it was not inconsistent with Truth`'s testimony,`"
 to certify the magistrate both before and after the marriage,
 "`all things having first passed with clearness through the meetings
 of Friends;`" that "`if the like were offered here,
-and to exempt and clear Friend`'s marriages from the penal laws,
+and to exempt and clear Friends`' marriages from the penal laws,
 Friends believe it would be accepted by Friends generally.`"
 "`We have been willing from the beginning,
 (writes George Whitehead on this occasion,) that

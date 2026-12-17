@@ -469,7 +469,7 @@ that we may all in the unity of the Spirit, dwell in the pure wisdom,
 which is from above;
 which comprehends that which would lead out to the setting up persons or things:
 that the power of the Godhead may be known in the body,
-in that prefect freedom which every member hath in Christ Jesus;
+in that perfect freedom which every member hath in Christ Jesus;
 that none may exercise lordship or dominion over another,
 nor the person of any be set apart, but as they continue in the power of Truth.
 And that none exercise any authority,
@@ -604,7 +604,7 @@ it commences thus:]
 [.salutation]
 Dear Friends and Brethren,
 
-We having certain information from some Friends of London,
+"`We having certain information from some Friends of London,
 of the great work and service of the Lord beyond the seas, in several parts and regions,
 as Germany, America, and many other islands and places, as Florence, Mantua, Palatine,
 Tuscany, Italy, Rome, Turkey, Jerusalem, France, Geneva, Norway, Barbados, Bermuda,
@@ -1289,9 +1289,9 @@ And at the Yearly Meeting,
 Friends have an account once a year from all the Yearly Meetings in the world,
 which are about twenty-six;^
 footnote:[In this number were doubtless included
-the Circulating or Conty Yearly Meetings in the Country.
+the Circulating or County Yearly Meetings in the Country.
 The following Yearly Meetings have been found mentioned in our records--Lancashire,
-Bristol, Wales, Aberdeen, Edinburgh, Ebulin, Maryland, Jamaica, Long Island,
+Bristol, Wales, Aberdeen, Edinburgh, Dublin, Maryland, Jamaica, Long Island,
 Rhode Island, Burlington--West Jersey, East Jersey, Pennsylvania, Bermudas, Holland,
 Dantzic, London; and it is probable there were also Yearly Meetings of Colchester,
 Norwich, Virginia, Antigua, Barbados, Nevis;
@@ -2242,7 +2242,7 @@ This document does not appear recorded in the minutes of the Meeting for Sufferi
 [.offset]
 ==== Bedfordshire and Northampton:
 
-* _In Town:_ John Staples, Frances Camfield
+* _In Town:_ John Staples, Francis Camfield.
 
 * _In Country:_ Edward Chester, of Dunstable, for Bedford. Daniel Wills, physician in Northampton.
 
@@ -2284,9 +2284,15 @@ This document does not appear recorded in the minutes of the Meeting for Sufferi
 
 ==== Ely and Lincolnshire:
 
-* _In Town:_ George Watts. William Parker. Thomas Hart. Ralph Rudyard.
+* _In Town:_ George Watts. William Parker.
 
-* _In Country:_ Samuel Cater. William Garland, at Gainsborough. Yorkshire. John Hall, near Mongsgate, in York.
+* _In Country:_ Samuel Cater. William Garland, at Gainsborough.
+
+==== Yorkshire:
+
+* _In Town:_ Thomas Hart. Ralph Rudyard.
+
+* _In Country:_ John Hall, near Mongsgate, in York.
 
 ==== Durham and Northumberland:
 

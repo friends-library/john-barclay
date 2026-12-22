@@ -153,7 +153,7 @@ by taking away their provost and the rest, men of note,
 without any kind of contradiction or obstacle.`" [.book-title]#History of the Troubles, etc.# p. 384. See also _Baillie`'s Letters and Journals._
 The above writer adds, that "`the Marquis +++[+++of Huntly]
 left the four captives at Strathboggie,
-who were transported therefore to Aucbindown upon the 2nd of April.`"
+who were transported from there to Auchindown upon the 2nd of April.`"
 No sooner had Huntly`'s party evacuated Aberdeen, than it was entered,
 according to Spalding, p. 405, "`on the 2nd of May,`" by the army of the Covenanters,
 which consisted of 6000 horse and foot, together with the Marquis of Argyle,
@@ -200,7 +200,7 @@ It belonged to the Earl Marischall:--so did also the _estate of Ury,_ not far fr
 and well known to the Society of Friends,
 as having since been in the possession of the _Barclay_ family; Colonel David,
 the father of their "`Apologist,`" having about this time purchased it of the Earl.
-Thorns, in his [.book-title]#History of Aberdeen,# relates, that the Earl,
+Thoms, in his [.book-title]#History of Aberdeen,# relates, that the Earl,
 with sixteen _Covenanting_ ministers and others, had taken refuge in Dunotter,
 while Montrose, with his Highland clan, ravaged the country;
 and that the latter wrote a letter to him, requesting him to support the royal cause,
@@ -320,7 +320,7 @@ Spalding, who evidently is not partial to him, notices that, in 1645,
 broke out in Aberdeen about the 1st of June, 1647,
 and continued its ravages till almost the end of October.
 The election of the magistrates this year, was held at Gilcomston,
-on account of the pestilence, which cut off in Aberdeen 1600 of the inhabitants.`" [.book-title]#Thorns`' History,# vol. i. p. 330.
+on account of the pestilence, which cut off in Aberdeen 1600 of the inhabitants.`" [.book-title]#Thoms`' History,# vol. i. p. 330.
 According to Kennedy,
 the population may be computed to have then stood at 9000.--Jaffray
 is conjectured to have been at that time a bailie or magistrate,
@@ -523,7 +523,7 @@ in the amendment of our lives and walking exemplary one before another.`"
 The day after his arrival, the King was conveyed to Aberdeen,
 where "`he was lodged in a merchant`'s house opposite the Tolbooth,`"
 as appears by a very particular account of his landing and reception,
-given in [.book-title]#Historical Discourses etc.# by Sir Edward Walker.`"
+given in [.book-title]#Historical Discourses etc.# by Sir Edward Walker.
 A letter is recorded in the Council register of Aberdeen, vol.
 53, signed by Jaffray and his fellow-commissioners at this juncture,
 and addressed to the magistrates, as follows.
@@ -634,7 +634,7 @@ I expect there will be no loss of time.`"--"`Then
 the Governor sent a letter to his excellency,
 to desire two Scotch gentlemen, then in Edinburgh, to come in to speak with him.
 Hereupon,
-his excellency returned these papers following to the Governor of Edinburgh Castle, viz:
+his excellency returned these papers following to the Governor of Edinburgh Castle, viz:`"
 
 [.embedded-content-document.letter]
 --
@@ -765,13 +765,13 @@ fully prove.
 Row`'s _Supplement to Blair`'s Life,_ a manuscript before referred to,
 notices "`some deserting the cause of monarchy and Presbytery,
 especially of the Malignant temper, with a few formerly accounted pious and gracious men;
-their minds being corrupted by Sectarian principals.`" p. 102.
+their minds being corrupted by Sectarian principles.`" p. 102.
 This writer further speaks of the extrajudicial meeting of Protesters,
 both ministers, elders, and professors, at Edinburgh, "`in the end of December,
 1651;`" and that one object they had, was to converse with some of these,
 for preventing _their compliance with the enemy,_ meaning, the Parliament`'s army.
-He observes, "`they war not all alike but for a sinful compliance,
-and following of the Sectaries courses, and favouring their errors.`"
+He observes, "`they war not all alike bent for a sinful compliance,
+and following of the Sectaries`' courses, and favouring their errors.`"
 "`The main business that was agitat at this meeting
 was anent a letter to be written to Cromwell.`"
 <<note-P-diary__xref_src,?LINKABLE-BACK>>
@@ -1057,7 +1057,7 @@ that a company of elders, either of a class or of a congregation,
 apart from the congregation, is called a church.
 Indeed, a congregation, with elders commonly, yea,
 and sometimes as contradistinguished from elders, aye, and sometimes also without elders,
-is sometimes termed a church, Acts 15:22-4, and 14:23.
+is sometimes termed a church, Acts 15:4, 22, and 14:23.
 Now, what an absurdity were it,
 to reject the usual acceptation of the word in the New Testament, and,
 without any colour of reason,
@@ -1077,7 +1077,7 @@ No where do we read in the gospel,
 of jurisdiction in relation to censure committed to a classical presbytery;
 all the power we find exercised by that meeting at Jerusalem, Acts, xv.,
 is dogmatical--("`Ye people and brethren`"--having their interest like-ways)--which
-the congregation divines willingly _yield_ all the certificate they use,
+the congregation divines willingly _yield;_ all the certificate they use,
 is, "`If ye do these things, ye shall do well,`" ver. 29,
 but do not threaten to sentence those who disobey, with excommunication.
 There might be something said from antiquity,
@@ -1153,7 +1153,7 @@ by the succeeding passage from Bishop Burnet`'s [.book-title]#History of His Own
 Speaking of the Covenanters, he says, "`Then they took up the name of _Malignants,_
 by which all who differed from them were distinguished:
 but the strictness of piety and good life,
-which had gained them so much reputation before the war, began to wear of;
+which had gained them so much reputation before the war, began to wear off;
 and instead of that, a fierceness of temper,
 and a copiousness of many long sermons and much longer prayers,
 came to be the distinction of the party.
@@ -1176,8 +1176,8 @@ and encouraged the profession of the gospel in all ranks.
 There was an order and discipline, and a face of gravity and piety among them,
 that amazed all people.
 Most of them were Independents and Anabaptists: they were all gifted men,
-and preached as they were moved.`"
-"`But the strongest testimony to the prosperous condition of religion in Scotland,
+and preached as they were moved.`'
+But the strongest testimony to the prosperous condition of religion in Scotland,
 is from the pen of Mr. James Kirton, afterwards one of the ministers of Edinburgh,
 who from his opportunities was well able to judge, and,
 from his sentiments as a Presbyterian,
@@ -1293,7 +1293,7 @@ found no rest _there_ for his mind, but passed _onward_ to the principles of the
 for, one of that name became a member, and sufferer for conscience-sake in the Society,
 as will be seen in the succeeding part of this volume.
 "`In the provincial assembly at Aberdeen, 1642,`" Orme proceeds to remark,
-"`There was,`" quoting Spalding, "``' great business about Brownism,
+"`There was,`" quoting Spalding, "`'`a great business about Brownism,
 lately crept into Aberdeen and other parts.`'`" At length it appears,
 "`the General Assembly of 1647, passed an act,
 prohibiting the importation of all books and pamphlets containing Independency and Anabaptism,
@@ -1324,12 +1324,12 @@ Purity of Communion, and Toleration._
 
 In Row`'s _Supplement to Blair`'s Life,_
 we have the following account of this conference.--"`In September,
-Mr`'s Samuel Rutherfoord, James Guthrie, Pat.
+Messrs. Samuel Rutherfoord, James Guthrie, Pat.
 Gillespie, and Jhone Carstaires went to Aberdeen,
 to confer with these who had declared themselves for separation.
-But Mr. Jhone Menzies, who was their ringleader, and the greatest dispute among them,
+But Mr. Jhone Menzies, who was their ringleader, and the greatest disputant among them,
 being sick, they could doe the less; notwithstanding, for the space of six days,
-they conferred and debated with one other two ministries and some regents in the college,
+they conferred and debated with one other two ministers and some regents in the college,
 in the hearing of many that hankered after that way.
 Alexander Jaffray, late provost of Aberdeen, was much for separation:
 there was some also there that was against infant baptism
@@ -1358,7 +1358,7 @@ the Editor is able but barely to supply that kind of information
 which he could have wished had been explained by our Diarist himself,
 in connection with his own incidental observations on the office.
 We are thus deprived of that which might possibly have thrown
-light upon his line of public action in those peculiar times,
+light upon his line of public action in those peculiar times.
 The office of Director of the Chancellry or Chancellary,
 was in some respects similar to that of Lord Chancellor
 in England,--supreme Head of the Court of Chancery;
@@ -1389,15 +1389,15 @@ so long as he shall therein well and faithfully demean himself.
 And our will and pleasure was, that the yearly salary of two hundred pounds,
 usual money of England, be allowed to the said Alexander Jaffray,
 for the execution of the said office,
-and our Council of Scotland to give order for payment thereof accordingly
+and our Council of Scotland to give order for payment thereof accordingly.
 And we did thereby ordain the Commissioners of exchequer to extend,
 and cause the said gift or nomination to be past our great seal of Scotland,
 in due and competent form.
 And our aforesaid nomination and enrollment in our buikes of exchequer
-should be to our said Commissioners are sufficient warrant in that behalf.
+should be to our said Commissioners a sufficient warrant in that behalf.
 
 Therefore we, with advice and consent of the Commissioners of our said exchequer,
-have given, granted, and disponed, like as we be the tenour hereof give, grant,
+have given, granted, and disponed, like as we by the tenour hereof give, grant,
 and dispone to the said Alexander Jaffray esquire,
 so long as he shall therein well and faithfully demean himself,
 the said office of Director of our Chancellarie,
@@ -1413,11 +1413,11 @@ which any of his predecessors, Directors of the Chancellarie,
 enjoyed or possessed at any time bygone, with the said fee of two hundred pounds,
 money of England, which the said Alexander Jaffray for the present possesseth.
 
-In testimony whereof we have append our great seal to their presents.
+In testimony whereof we have appended our great seal to these presents.
 At Edinburgh, the twentieth day of November,
 the year of our Lord one thousand six hundred and fifty seven years.
 
-By warrant signed be the Commissioners of the exchequer.
+By warrant signed by the Commissioners of the exchequer.
 +++[+++Endorsement]
 
 [.signed-section-closing]
@@ -1431,7 +1431,7 @@ Johesone dept.
 
 --
 
-Alexander`'s Brodie`'s name has already appeared in a preceding page,
+Alexander Brodie`'s name has already appeared in a preceding page,
 as one of the Commissioners to treat with the King at Breda.
 He had been one of the Lords or Judges in the Court of Session in 1650,
 as he afterward was in 1658.
@@ -1521,10 +1521,10 @@ The _warrant of nomination_ is now to be given, in submission to which,
 our worthy Author became involved in so high responsibility:
 it is inserted in "`Cromwelliana,`" p. 125.
 
-"`A copy of the Letter of his Excellency the Lord General Cromwell,
+A copy of the Letter of his Excellency the Lord General Cromwell,
 sent to the members called to take upon them the trust of the government of this Commonwealth.
 
-"`Forasmuch as upon the dissolution of the late Parliament, it became necessary,
+Forasmuch as upon the dissolution of the late Parliament, it became necessary,
 that the peace, safety, and good government of this commonwealth, should be provided for;
 and in order thereunto, divers persons fearing God, and of approved fidelity and honesty,
 are by myself, with the advice of my Council of officers, nominated,
@@ -1627,7 +1627,7 @@ the constitution of the treasury was simplified and improved;
 unnecessary offices were totally abolished,
 and the salaries of the others considerably reduced;
 the public accounts were subjected to the most rigorous scrutiny.`"
-He further informs us, the Court of Chancery was to be remodeled or abolished,
+He further informs us, "`the Court of Chancery was to be remodeled or abolished,
 the punishment of death for theft was not to be tolerated, tithes were to be done away,
 and the choice and maintenance of the minister to be vested in the body of the parishioners.`"
 Thus much is at least due, in explanation of Jaffray`'s laconic expressions,
@@ -1640,8 +1640,8 @@ the poor--for inquiring into the revenues of hospitals--for regulating the commi
 of the peace throughout the nation--for public debts--for receiving accusation of bribery,
 public frauds,
 and breach of public trust--also for the advancement of learning--for removing all laws
-and ordinances which are hindrances to the progress of the gospel,--besides others,
-+++[+++n a tract, preserved in the Library of the British Museum, entitled,
+and ordinances which are hindrances to the progress of the gospel,--besides others.
+In a tract, preserved in the Library of the British Museum, entitled,
 "`True manner of the sitting of the Parliament, etc.
 August,
 1653,`" Jaffray`'s name appears on a Committee "`for
@@ -1652,7 +1652,7 @@ With regard to the first of these, it is to be understood, that the most importa
 and perhaps main business devolving on that Committee, was, _the settlement of a union,
 then attempted, between England and Scotland:_--Cromwell`'s name, of course,
 stands foremost upon it.
-This is evident from Lamont`'s Diary, p. 68.--"`1663,
+This is evident from Lamont`'s Diary, p. 68.--"`1653,
 June 24th. The Commissioners for Scotland being called
 for by General Cromwell and his council of officers,
 to treat about a union of their nations, went for England at this time.`"
@@ -1670,7 +1670,7 @@ Upon this question there ensued a debate,
 Every instant the house increased by the resort of members.
 This did not suit the views of Cromwell`'s followers,
 who began to fear that the motion might be carried against them.
-They therefore devised a new and irregular expedient, suited to the energy, Rous,
+They therefore devised a new and irregular expedient, suited to the emergency. Rous,
 the speaker, was on their side of the question.
 Suddenly he rose, and left the chair.
 The sergeant took up the mace, and carried it before him, as he quitted the hall;
@@ -1735,7 +1735,7 @@ it was his desire and aim to benefit the interests of solid piety and Christian 
 Baxter, while by no means favourable to the commission,
 speaks in general terms thus favourably of the results of their proceedings.
 "`They saved many a congregation from ignorant, ungodly,
-drunken teachers that sort of ministers, that either preached against a holy life,
+drunken teachers--that sort of ministers, that either preached against a holy life,
 or preached as men that never were acquainted with it:--all
 those who used the ministry as a common trade to live by,
 and were never likely to convert a soul:--all these they usually rejected,
@@ -1817,7 +1817,7 @@ another,`" might have occasionally thrown in contact these worthies.
 And yet, with that lowly, retiring habit of soul which characterised them both,
 and differing from each other on many important questions
 which then agitated the most religiously disposed,
-it is still matter of doubt, whether Jaffray had any intercourse with Leighiton,
+it is still matter of doubt, whether Jaffray had any intercourse with Leighton,
 so as to derive light or comfort through his means.
 We may, however, rest satisfied with the conclusion,
 that though they saw not in all things "`eye to eye,`" yet,
@@ -1969,7 +1969,7 @@ and very near the Earl of Kintore`'s residence.
 === Note GG.
 
 "`Dr. Thomas Goodwin, whom Wood,
-in the [.book-title]#Athena Oxonienses# denominates,`' one of the _atlases_ and
+in the [.book-title]#Athena Oxonienses# denominates, '`one of the _atlases_ and
 patriarchs of Independency,`' was President of Magdalen College, Oxford.`"
 He is represented, in the Memoir of the Life of Owen, "`as rather too high a Calvinist,
 but distinguished for his piety, learning, and industry;
@@ -2019,7 +2019,7 @@ he says, _had deserted the cause of Presbytery_ as well as that of monarchy.
 "`having layed down their charges and gone in to the enemy,
 (especially the young lairde of Swintowne, who, before the invasion,
 was suspected to favour the enemy and some sectarian
-errors,)--"`p. 88. He was excommunicated in 1651,
+errors,)--`" p. 88. He was excommunicated in 1651,
 as the same MS. sets forth, by the Commission of the General Assembly at Perth;
 but after this, in 1656, _Nicoll`'s Diary_ relates,
 he "`was relaxed from that sentence of excommunication,`"
@@ -2038,15 +2038,15 @@ He joined in a petition to that body, "`with the other deputies then in London,
 who in 1652 consented to the union of Scotland with
 England,`" "`for perfecting that union.`"
 The following are the next passages in _Nicoll`'s Diary_ relating to him.
-"`Judge Swynton also, being repute to half secret correspondence with this Lord Lambert,
+"`Judge Swynton also, being reputed to have secret correspondence with this Lord Lambert,
 was taken notice of heir in Scotland, apprehended and secured in the citadel of Leith,
 upon the 16th day of January, 1660.`"
 "`July 20th, Lord Swynton was taken in King Street, out of his bed, in a Quaker`'s house,
-and was brought to Quhytehall, and hereafter sent fettered to the prison of Gaithous,
-where the thieves and robbers are imprisoned.
+and was brought to Quhytehall, and thereafter sent fettered to the prison of Gaithous,
+where the thieves and robbers are imprisoned.`"
 "`December, 21st. As for the Lord Swynton, he was also transported to Scotland,
 and in the same ship with the Marques of Ergyll;
-and went along with him through Edinburgh, being one person for falt and excommunicate.
+and went along with him through Edinburgh, being one person forfeited and excommunicate.
 The Marques was tenderly conveyed betwixt two bailleis of Edinburgh;
 but Swynton by the town officers, environed with thousands of people, men and women,
 being one fanatic person and one Quaker,
@@ -2237,7 +2237,7 @@ and not to remove forth thereof but by order of Parliament, under the pain of 20
 
 [.signed-section-signature]
 +++[+++Signed]
-Glencairne, Cancellarius, I. P. D. Pari.
+Glencairne, Cancellarius, I. P. D. Parl.
 
 The Lord Commissioner of Estates of Parliament,
 gives hereby warrant and order to the magistrates of Edinburgh,

@@ -103,7 +103,7 @@ where it could be done, rather than inserting statements in my own terms,
 though _grounded upon_ intermediate or even original testimony.
 Fully sensible how much they need indulgence, I shall be well satisfied,
 if those to whose hands the Work may come, are led,
-by a careful examination persons have of the Notes,
+by a careful examination of the Notes,
 more fully to appreciate _the nature_ of those circumstances to which the Diary alludes;
 but above all, _the spirit_ of those reflections,
 which with so much lively weight and ingenuous simplicity he unfolds.
@@ -111,7 +111,7 @@ which with so much lively weight and ingenuous simplicity he unfolds.
 With regard to the character of the times in which Alexander Jaffray lived,
 especially the times of the Commonwealth, there has been a great disparity of opinion,
 according to the favourable or unfavourable medium,
-through which been disposed to view this question.
+through which persons have been disposed to view this question.
 I would, however, venture to submit the following passage from a modern publication,
 as embracing some just and judicious considerations.
 
@@ -143,12 +143,12 @@ There must have been a large quantity of sterling coin,
 when there was such a circulation of counterfeit.
 In the best of the men of that period, there was, doubtless,
 a tincture of unscriptural enthusiasm,
-and the use of a phraseology revolting to the test of modern time; in many, perhaps,
+and the use of a phraseology revolting to the taste of modern time; in many, perhaps,
 there was nothing more: but to infer, that _therefore_ all was base, unnatural deceit,
 would be unjust and unwise.
 "`A reformation,`" says Jortin, +++[+++in his [.book-title]#Remarks on Ecclesiastical History,#]
 "`is seldom carried on, without heat and vehemence, which borders upon enthusiasm.`"
-As Cicero has observed, that there never was a great man sine aflatu divino; so,
+As Cicero has observed, that there never was a great man sine afflatu divino; so,
 in times of religious contests, there seldom was a man very zealous for liberty,
 civil and ecclesiastical, and a declared active enemy to insolent tyranny,
 blind superstition, political godliness, bigotry, and pious frauds,
@@ -258,7 +258,7 @@ in their heavenly race.
 We see, in his narrative,
 to what conclusions the pure dictates of the Holy Spirit brought him,
 to what they tended, and how they operated on an honest,
-and humble soul--even to break down the strongest bias; as it were, to remould the man,
+and humbled soul--even to break down the strongest bias; as it were, to remould the man,
 reducing all things "`to the obedience of Christ.`"
 I earnestly desire for my readers, whatever be their standing in the universal church,
 that they may be enabled profitably to reflect upon this feature of his case,
@@ -291,8 +291,8 @@ if anything is loved more than Him,
 it is impossible to be his disciple.
 By such conduct the tribulations of the kingdom may often be avoided,
 but the consolations and rewards of it will also be lost.
-"`If any man serve me let him follow me; and where I am, there shall also my servant be;
-if, any man serve me, him will my father honour, John 12:26.`"
+'`If any man serve me let him follow me; and where I am, there shall also my servant be;
+if any man serve me, him will my father honour,`' John 12:26.`"
 --Orme`'s [.book-title]#Memoirs of the Life of Owen,# p. 60.
 
 Some slight observations are yet to be subjoined,
@@ -364,13 +364,13 @@ to treasure up and to proclaim such evidences of the faithfulness
 of the Most High in his dealings with his children;
 and they have ever considered _themselves_ as subjects and witnesses
 of his redeeming mercy and all-sufficient grace in Jesus Christ.
-In conformation of this position,
+In confirmation of this position,
 may be brought forward the language of William Penn at the
 beginning of his Preface to Robert Barclay`'s [.book-title]#Works.#
 "`Our blessed Lord having effectually gathered and
 fed his people by his disciples in this generation,
 it is a duty we owe to God and ourselves, as well as to them,
-that we gather up the remainder of the testimonies of love and service,
+that we gather up the remainder of their testimonies of love and service,
 that so nothing be lost.`"
 
 The foregoing being the acknowledged ground-work of the ensuing Memoirs, it may be added,
@@ -416,7 +416,7 @@ and if such classes or persons, on whom any degree of opprobrium has rested,
 testify against the conduct of those that have given cause for it,
 _their system of religious policy_ is not by any means chargeable with faults,
 that have been disowned by them,
-and condemned although this very course has been pursued towards the Friends,
+and condemned; although this very course has been pursued towards the Friends,
 by some whose character ranks well in the estimation of the public.--See Joseph Gurney
 Bevan`'s [.book-title]#Refutation of Some of the More Modern Misrepresentations of the Friends.#
 Such instances, however, of individuals, who have in any wise failed of the grace of God,
@@ -539,7 +539,7 @@ _their willingness to suffer, being innocent,
 while by principle they precluded themselves from injuring any;_ whereas, says he,
 "`there is little reason to pity one, who is but dealt by,
 according as he would deal with others.`"
-Such a doctrine at this last instance involves, would make,
+Such a doctrine as this last instance involves, would make,
 (as Barclay proceeds to show,) "`all suffering for religion,
 which of old was the glory of Christians, to be but of pure necessity; whereby,
 they are not led as lambs to the slaughter, as was the Captain of their salvation,
@@ -564,7 +564,7 @@ though written before the time when Friends in Scotland
 had to endure a large portion of their ill-treatment,
 they are, nevertheless, equally and very specially applicable to the troubles,
 which so quickly after came upon them.
-Therefore, I judge it fitting,
+"`Therefore, I judge it fitting,
 briefly to add something in this place concerning the nature of true Christian sufferings;
 whereunto a very faithful testimony has been borne by God`'s witnesses,
 whom he has raised up in this age--beyond what has been
@@ -577,7 +577,7 @@ according to the dispensation of light in that day appearing; and of whom,
 many were utter enemies to persecution,
 as by their testimonies against it might be made appear.
 
-"`But the true, faithful, and Christian suffering, is,
+But the true, faithful, and Christian suffering, is,
 for men to profess what they are persuaded is right,
 and so practise and perform their worship towards God,
 as being their true right so to do; and neither to do more in that,
@@ -594,7 +594,7 @@ when they can get the magistrate upon their side,
 not only stretch their own liberty to the utmost,
 but seek to establish the same by denying it to others.
 
-"`But of this excellent patience and sufferings,
+But of this excellent patience and sufferings,
 the witnesses of God in scorn called Quakers, have given a manifest proof.
 For, so soon as God revealed his Truth among them, without regard to all opposition,
 or what they might meet with, they went up and down as they were moved of the Lord,
@@ -640,7 +640,7 @@ _(which may in due time be published to the nations,
 for we have them upon record;)_ a kind of negative liberty has been obtained, so that,
 at present, for the most part we meet together without disturbance from the magistrate.
 
-"`But, on the contrary, most Protestants,
+But, on the contrary, most Protestants,
 when they have not the allowance and tolerance of the magistrate, meet only in secret,
 and hide their testimony; and if they be discovered,
 if there be any probability of making their escape by force,
@@ -659,7 +659,7 @@ than if all of them had provided themselves with swords and pistols.`"
 He adds, "`The most severely persecuted body of Christians,
 which this country has in latter ages seen,
 was a body who never raised the arm of resistance.
-They wore out that iron rode of oppression,
+They wore out that iron rod of oppression,
 which the attrition of violence might have wetted into a weapon,
 that would have cut them off from the earth;--and
 they now reap the fair fruit of their principles,

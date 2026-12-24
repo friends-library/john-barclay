@@ -4,7 +4,7 @@
 [.blurb]
 === Concerning John Barclay, who died on the 11th of Fifth Month, 1838, and his remains were interred at Winchmore Hill, Middlesex, on the 18th of the same.
 
-[quote.scripture, , Matt. 5:17]
+[quote.scripture, , Matt. 5:8]
 ____
 Blessed are the pure in heart, for they shall see God.
 ____
@@ -32,7 +32,7 @@ sorrow and trouble, which has been, through unutterable mercy, experienced by me
 He was made willing to abide under the judgments of the Lord,
 and was favoured to know, that these chastisements from
 his heavenly Father`'s hand were administered in love;
-in a sense of which, his heart was often made to over flow with thankfulness;
+in a sense of which, his heart was often made to overflow with thankfulness;
 and he was brought into a state of submission to the Lord`'s will,
 and humble dedication to his requirings.
 Alluding, some years afterwards,
@@ -42,7 +42,7 @@ that though many almost indescribable temptations and presentations
 of evil have been permitted to come about me,
 sometimes like a mighty flood, so that in hours of extreme weakness,
 I have been many and many a time ready to give up
-the "`fight of faith;`" yet to this day the Lord,
+the '`fight of faith;`' yet to this day the Lord,
 strong and mighty, has been pleased in his abundant compassion, to encamp around me,
 and to give me songs of deliverance, songs of triumph and of praise.
 In His name will I set up my banner; who is a rock of defence,
